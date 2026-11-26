@@ -1,26 +1,6 @@
 {
-  "guncellendi": "2026-11-19T14:26:27.962Z",
+  "guncellendi": "2026-11-26T15:14:55.031Z",
   "olaylar": [
-    {
-      "id": "gdp-2026-11-25",
-      "kod": "gdp",
-      "ulke": "US",
-      "olay": "ABD GSYH, ikinci tahmin (2026 3. çeyrek)",
-      "kurum": "ABD Ekonomik Analiz Bürosu (BEA)",
-      "tarih_utc": "2026-11-25T13:30:00Z",
-      "onem": "orta",
-      "kaynak_link": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "id": "pce-2026-11-25",
-      "kod": "pce",
-      "ulke": "US",
-      "olay": "ABD kişisel gelir ve harcamalar (PCE) - Ekim 2026",
-      "kurum": "ABD Ekonomik Analiz Bürosu (BEA)",
-      "tarih_utc": "2026-11-25T13:30:00Z",
-      "onem": "yuksek",
-      "kaynak_link": "https://www.bea.gov/news/schedule"
-    },
     {
       "id": "issizlik_tr-2026-11-30",
       "kod": "issizlik_tr",
