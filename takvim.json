@@ -1,16 +1,6 @@
 {
-  "guncellendi": "2026-11-29T14:15:18.718Z",
+  "guncellendi": "2026-12-01T23:53:05.005Z",
   "olaylar": [
-    {
-      "id": "issizlik_tr-2026-11-30",
-      "kod": "issizlik_tr",
-      "ulke": "TR",
-      "olay": "Türkiye işgücü istatistikleri (işsizlik) - Ekim 2026",
-      "kurum": "Türkiye İstatistik Kurumu (TÜİK)",
-      "tarih_utc": "2026-11-30T07:00:00Z",
-      "onem": "orta",
-      "kaynak_link": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi"
-    },
     {
       "id": "gsyh_tr-2026-12-01",
       "kod": "gsyh_tr",
