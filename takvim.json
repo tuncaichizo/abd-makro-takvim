@@ -1,16 +1,6 @@
 {
-  "guncellendi": "2026-12-01T23:53:05.005Z",
+  "guncellendi": "2026-12-03T05:00:18.060Z",
   "olaylar": [
-    {
-      "id": "gsyh_tr-2026-12-01",
-      "kod": "gsyh_tr",
-      "ulke": "TR",
-      "olay": "Türkiye GSYH (çeyreklik) - III. Çeyrek: Temmuz-Eylül 2026",
-      "kurum": "Türkiye İstatistik Kurumu (TÜİK)",
-      "tarih_utc": "2026-12-01T07:00:00Z",
-      "onem": "orta",
-      "kaynak_link": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi"
-    },
     {
       "id": "tufe-2026-12-03",
       "kod": "tufe",
