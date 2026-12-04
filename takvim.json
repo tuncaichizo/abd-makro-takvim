@@ -1,16 +1,6 @@
 {
-  "guncellendi": "2026-12-03T05:00:18.060Z",
+  "guncellendi": "2026-12-04T05:57:03.801Z",
   "olaylar": [
-    {
-      "id": "tufe-2026-12-03",
-      "kod": "tufe",
-      "ulke": "TR",
-      "olay": "Türkiye enflasyonu (TÜFE) - Kasım 2026",
-      "kurum": "Türkiye İstatistik Kurumu (TÜİK)",
-      "tarih_utc": "2026-12-03T07:00:00Z",
-      "onem": "yuksek",
-      "kaynak_link": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi"
-    },
     {
       "id": "nfp-2026-12-04",
       "kod": "nfp",
